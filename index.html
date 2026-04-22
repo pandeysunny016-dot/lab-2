@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny AI - Premium Chat Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">S</div>
+                <h1>Sunny AI</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="new-chat-btn">
+                    <i class="fas fa-plus"></i> New Chat
+                </button>
+                <div class="chat-history">
+                    <div class="history-item active">
+                        <i class="far fa-message"></i> Current Session
+                    </div>
+                </div>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">U</div>
+                    <span>Guest User</span>
+                </div>
+                <button class="settings-btn"><i class="fas fa-cog"></i></button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="model-info">
+                    <span class="status-dot"></span>
+                    <span class="model-name">Llama-3.2-1B-Instruct</span>
+                </div>
+                <div class="header-actions">
+                    <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+                </div>
+            </header>
+
+            <div id="chat-messages" class="messages-container">
+                <!-- Welcome Message -->
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I'm <strong>Sunny AI</strong>. How can I assist you today? I can generate text or create stunning images for you.
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-wrapper">
+                <div class="mode-selector">
+                    <button id="mode-text" class="mode-btn active" title="Chat Mode">
+                        <i class="fas fa-comment-alt"></i> Chat
+                    </button>
+                    <button id="mode-image" class="mode-btn" title="Image Generation Mode">
+                        <i class="fas fa-image"></i> Image
+                    </button>
+                </div>
+                
+                <div class="input-container">
+                    <textarea id="user-input" placeholder="Message Sunny AI..." rows="1"></textarea>
+                    <div class="input-actions">
+                        <button id="send-btn" class="send-button" title="Send Message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                <p class="input-disclaimer">Sunny AI can make mistakes. Check important info.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
